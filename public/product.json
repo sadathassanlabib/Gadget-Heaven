@@ -1,0 +1,256 @@
+[
+  {
+    "id": "1",
+    "product_title": "Dell XPS 13",
+    "product_image": "https://lh3.googleusercontent.com/proxy/Kkjzqnxhj9daehxgUnofHG9eEqPfiXJ9Wxqx7xaZ_o3GjJwSmJJ2JqcEaYjbRLSQhodA1JTim3NWqivjiQG2spUPsBT4crXlOoqRT3uAFEXH-4WPCs_JMbYqxwtjVuy2a3Ro12wmrdJy3lIRgXxdaI8",
+    "category": "Laptop",
+    "price": 999.99,
+    "description": "13-inch laptop with a stunning InfinityEdge display.",
+    "Specification": ["Intel Core i7", "16GB RAM", "512GB SSD", "13.3\" FHD Display"],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "id": "2",
+    "product_title": "MacBook Air M1",
+    "product_image": "https://www.apple.com/newsroom/images/product/mac/standard/Apple_MacBook-Pro_14-16-inch_10182021_big.jpg.large.jpg",
+    "category": "Mac Book",
+    "price": 1099.99,
+    "description": "Apple's thinnest, lightest notebook, completely transformed by the Apple M1 chip.",
+    "Specification": ["Apple M1 Chip", "8GB RAM", "256GB SSD", "13.3\" Retina Display"],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "id": "3",
+    "product_title": "Samsung Galaxy S21",
+    "product_image": "https://www.shopz.com.bd/wp-content/uploads/2021/11/Oneplus-9-Pro-12-256-1.jpg",
+    "category": "Phone",
+    "price": 799.99,
+    "description": "Samsung's flagship phone with pro-grade camera.",
+    "Specification": ["Snapdragon 888", "8GB RAM", "128GB Storage", "6.2\" Dynamic AMOLED 2X"],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "id": "4",
+    "product_title": "Apple iPhone 13",
+    "product_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSql4uHn6C62U8cUFdpTB79kkC1JTu-SQGYg&s",
+    "category": "Iphone",
+    "price": 899.99,
+    "description": "Apple's latest smartphone with A15 Bionic chip.",
+    "Specification": ["A15 Bionic", "4GB RAM", "128GB Storage", "6.1\" Super Retina XDR"],
+    "availability": true,
+    "rating": 4.9
+  },
+  {
+    "id": "5",
+    "product_title": "Apple Watch Series 7",
+    "product_image": "https://i5.walmartimages.com/seo/Restored-Apple-Watch-Gen-7-Series-7-41mm-Starlight-Aluminum-Starlight-Sport-Band-MKMY3LL-A-Refurbished_5ab9823c-3d67-4136-a66a-cf539e423b60.c68ae3b693a777ab649a1d24d87bb992.jpeg",
+    "category": "Smart Watch",
+    "price": 399.99,
+    "description": "Apple's latest smartwatch with advanced health tracking.",
+    "Specification": ["GPS", "Always-On Retina display", "Blood Oxygen Sensor"],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "id": "6",
+    "product_title": "Lenovo ThinkPad X1 Carbon",
+    "product_image": "https://mcsolution.com.bd/wp-content/uploads/2024/01/Lenovo-ThinkPad-X1-Carbon-Gen11-O1WW-11P-price-in-Bangladesh-MC-Solution-BD-1200x900.webp",
+    "category": "Laptop",
+    "price": 1299.99,
+    "description": "Durable and lightweight with a premium design.",
+    "Specification": ["Intel Core i7", "16GB RAM", "1TB SSD", "14\" FHD Display"],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "id": "7",
+    "product_title": "OnePlus 9 Pro",
+    "product_image": "https://files.refurbed.com/ii/oneplus-9-pro-1655283757.jpg?t=resize&h=630&w=1200",
+    "category": "Phone",
+    "price": 969.99,
+    "description": "Flagship performance with Hasselblad camera.",
+    "Specification": ["Snapdragon 888", "12GB RAM", "256GB Storage", "6.7\" Fluid AMOLED"],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "id": "8",
+    "product_title": "Google Pixel 6",
+    "product_image": "https://fdn.gsmarena.com/imgroot/reviews/21/oneplus-9-pro/lifestyle/-1200w5/gsmarena_015.jpg",
+    "category": "Phone",
+    "price": 699.99,
+    "description": "Google's new Pixel with custom-built Tensor chip.",
+    "Specification": ["Google Tensor", "8GB RAM", "128GB Storage", "6.4\" AMOLED Display"],
+    "availability": false,
+    "rating": 4.4
+  },
+  {
+    "id": "9",
+    "product_title": "Samsung Galaxy Watch 4",
+    "product_image": "https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_hero_09142021_big.jpg.large.jpg",
+    "category": "Smart Watch",
+    "price": 299.99,
+    "description": "A smartwatch for the health-conscious.",
+    "Specification": ["Wear OS", "Body Composition Analysis", "Blood Oxygen Tracking"],
+    "availability": true,
+    "rating": 4.2
+  },
+  {
+    "id": "10",
+    "product_title": "MacBook Pro 14 M1 Pro",
+    "product_image": "https://www.macworld.com/wp-content/uploads/2023/12/14-inch-MacBook-Pro-2021-1-1.jpg?quality=50&strip=all&w=1024",
+    "category": "Mac Book",
+    "price": 1999.99,
+    "description": "MacBook Pro with M1 Pro chip for power users.",
+    "Specification": ["Apple M1 Pro", "16GB RAM", "512GB SSD", "14.2\" Liquid Retina XDR"],
+    "availability": true,
+    "rating": 4.9
+  },
+  {
+    "id": "11",
+    "product_title": "Microsoft Surface Laptop 4",
+    "product_image": "https://www.pchouse.com.bd/image/cache/catalog/00-microsoft/microsoft-surface-laptop-4-core-i7-laptop-/microsoft-surface-laptop-4-core-i7-laptop-1-600x500h.jpg.webp",
+    "category": "Laptop",
+    "price": 1149.99,
+    "description": "Sleek design with all-day battery life.",
+    "Specification": ["AMD Ryzen 7", "16GB RAM", "512GB SSD", "13.5\" PixelSense Display"],
+    "availability": true,
+    "rating": 4.3
+  },
+  {
+    "id": "12",
+    "product_title": "Apple iPhone 12",
+    "product_image": "https://img.drz.lazcdn.com/static/bd/p/7ddae60b13f7d9e194fe3459491deb4b.jpg_720x720q80.jpg",
+    "category": "Iphone",
+    "price": 799.99,
+    "description": "Fast 5G connectivity with A14 Bionic chip.",
+    "Specification": ["A14 Bionic", "4GB RAM", "128GB Storage", "6.1\" Super Retina XDR"],
+    "availability": false,
+    "rating": 4.7
+  },
+  {
+    "id": "13",
+    "product_title": "Fitbit Versa 3",
+    "product_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJo6RTOx17p8-CBVlrFRU_6qc6sv6-Y-DtbA&s",
+    "category": "Smart Watch",
+    "price": 229.99,
+    "description": "Health and fitness smartwatch with GPS.",
+    "Specification": ["GPS", "Heart Rate Monitoring", "Sleep Tracking"],
+    "availability": true,
+    "rating": 4.3
+  },
+  {
+    "id": "14",
+    "product_title": "Xiaomi Mi 11",
+    "product_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdqGHONF2EpUXN-gLS7ulkLI_TFqZAXVrTtw&s",
+    "category": "Phone",
+    "price": 749.99,
+    "description": "Flagship experience with advanced display.",
+    "Specification": ["Snapdragon 888", "8GB RAM", "128GB Storage", "6.81\" AMOLED"],
+    "availability": true,
+    "rating": 4.4
+  },
+  {
+    "id": "15",
+    "product_title": "HP Spectre x360",
+    "product_image": "https://computermania-bd.b-cdn.net/wp-content/uploads/HP-Spectre-16-F1013DX-in-BD.jpg",
+    "category": "Laptop",
+    "price": 1349.99,
+    "description": "2-in-1 laptop with stunning visuals.",
+    "Specification": ["Intel Core i7", "16GB RAM", "512GB SSD", "13.3\" FHD Touch"],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "id": "16",
+    "product_title": "Apple iPhone SE (2022)",
+    "product_image": "https://inventstore.in/wp-content/uploads/2023/04/iPhone_13_Green.webp",
+    "category": "Iphone",
+    "price": 429.99,
+    "description": "Compact iPhone with A15 Bionic chip.",
+    "Specification": ["A15 Bionic", "3GB RAM", "64GB Storage", "4.7\" Retina HD"],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "id": "17",
+    "product_title": "Huawei Watch GT 3",
+    "product_image": "https://adminapi.applegadgetsbd.com/storage/media/large/4125-61100.jpg",
+    "category": "Smart Watch",
+    "price": 199.99,
+    "description": "Smartwatch with advanced health tracking.",
+    "Specification": ["Health Tracking", "Battery Life up to 14 days", "Water Resistant"],
+    "availability": false,
+    "rating": 4.3
+  },
+  {
+    "id": "18",
+    "product_title": "Google Pixelbook Go",
+    "product_image": "https://cdn.mos.cms.futurecdn.net/efhFoMEcdnPXQFDQPBiZD3-1200-80.jpg",
+    "category": "Laptop",
+    "price": 849.99,
+    "description": "Chromebook with brilliant display and great battery life.",
+    "Specification": ["Intel Core i5", "8GB RAM", "128GB SSD", "13.3\" FHD Display"],
+    "availability": true,
+    "rating": 4.1
+  },
+  
+  {
+    "id": "19",
+    "product_title": "Dell XPS 13",
+    "product_image": "https://lh3.googleusercontent.com/proxy/Kkjzqnxhj9daehxgUnofHG9eEqPfiXJ9Wxqx7xaZ_o3GjJwSmJJ2JqcEaYjbRLSQhodA1JTim3NWqivjiQG2spUPsBT4crXlOoqRT3uAFEXH-4WPCs_JMbYqxwtjVuy2a3Ro12wmrdJy3lIRgXxdaI8",
+    "category": "All Product",
+    "price": 999.99,
+    "description": "13-inch laptop with a stunning InfinityEdge display.",
+    "Specification": ["Intel Core i7", "16GB RAM", "512GB SSD", "13.3\" FHD Display"],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "id": "20",
+    "product_title": "MacBook Air M1",
+    "product_image": "https://www.apple.com/newsroom/images/product/mac/standard/Apple_MacBook-Pro_14-16-inch_10182021_big.jpg.large.jpg",
+    "category": "All Product",
+    "price": 1099.99,
+    "description": "Apple's thinnest, lightest notebook, completely transformed by the Apple M1 chip.",
+    "Specification": ["Apple M1 Chip", "8GB RAM", "256GB SSD", "13.3\" Retina Display"],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "id": "21",
+    "product_title": "Samsung Galaxy S21",
+    "product_image": "https://www.shopz.com.bd/wp-content/uploads/2021/11/Oneplus-9-Pro-12-256-1.jpg",
+    "category": "All Product",
+    "price": 799.99,
+    "description": "Samsung's flagship phone with pro-grade camera.",
+    "Specification": ["Snapdragon 888", "8GB RAM", "128GB Storage", "6.2\" Dynamic AMOLED 2X"],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "id": "22",
+    "product_title": "Apple iPhone 13",
+    "product_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSql4uHn6C62U8cUFdpTB79kkC1JTu-SQGYg&s",
+    "category": "All Product",
+    "price": 899.99,
+    "description": "Apple's latest smartphone with A15 Bionic chip.",
+    "Specification": ["A15 Bionic", "4GB RAM", "128GB Storage", "6.1\" Super Retina XDR"],
+    "availability": true,
+    "rating": 4.9
+  },
+  {
+    "id": "23",
+    "product_title": "Apple Watch Series 7",
+    "product_image": "https://i5.walmartimages.com/seo/Restored-Apple-Watch-Gen-7-Series-7-41mm-Starlight-Aluminum-Starlight-Sport-Band-MKMY3LL-A-Refurbished_5ab9823c-3d67-4136-a66a-cf539e423b60.c68ae3b693a777ab649a1d24d87bb992.jpeg",
+    "category": "All Product",
+    "price": 399.99,
+    "description": "Apple's latest smartwatch with advanced health tracking.",
+    "Specification": ["GPS", "Always-On Retina display", "Blood Oxygen Sensor"],
+    "availability": true,
+    "rating": 4.6
+  }
+]

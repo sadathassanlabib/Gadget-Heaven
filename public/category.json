@@ -1,0 +1,41 @@
+[
+
+    {
+        "product_id": "1",
+        "category": "All Product",
+        "slug": "apple-watch-series-7"
+      
+      
+      },
+    {
+      "product_id": "2",
+      "category": "Laptop",
+      "slug": "dell-xps-13"
+    },
+    {
+      "product_id": "3",
+      "category": "Mac Book",
+      "slug": "macbook-air-m1"
+    },
+    {
+      "product_id": "4",
+      "category": "Phone",
+      "slug": "samsung-galaxy-s21"
+    },
+    {
+      "product_id": "5",
+      "category": "Iphone",
+      "slug": "apple-iphone-13"
+    },
+    {
+      "product_id": "6",
+      "category": "Smart Watch",
+      "slug": "apple-watch-series-7"
+    
+    
+    }
+   
+  
+  ]
+  
+  
